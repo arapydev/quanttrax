@@ -1,0 +1,150 @@
+2025-08-04 07:32:51,796 - asyncio - DEBUG - Using proactor: IocpProactor
+2025-08-04 07:32:51,849 - main - WARNING - No se encontró archivo de configuración, creando uno nuevo.
+2025-08-04 07:32:51,851 - main - INFO - Configuración guardada.
+2025-08-04 07:32:51,863 - main - INFO - Conexión con MetaTrader 5 establecida.
+2025-08-04 07:40:31,151 - main - INFO - Conexión con MetaTrader 5 cerrada.
+2025-08-04 07:55:01,985 - asyncio - DEBUG - Using proactor: IocpProactor
+2025-08-04 07:55:02,209 - main - INFO - Configuración cargada para: ['EURUSD']
+2025-08-04 07:55:02,231 - main - INFO - Conexión con MetaTrader 5 establecida.
+2025-08-04 08:08:48,770 - main - ERROR - Error en WebSocket: WebSocketDisconnect()
+2025-08-04 08:08:48,783 - main - INFO - Suscripciones canceladas.
+2025-08-04 08:14:11,977 - main - ERROR - Error en WebSocket: WebSocketDisconnect()
+2025-08-04 08:14:12,023 - main - INFO - Suscripciones canceladas.
+2025-08-04 08:15:11,870 - main - INFO - INTENTANDO EJECUTAR ORDEN: BUY 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 08:15:12,195 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88906281
+2025-08-04 08:17:26,865 - main - INFO - SL de la posición #88906281 movido +1 pips.
+2025-08-04 08:17:27,847 - main - INFO - SL de la posición #88906281 movido +1 pips.
+2025-08-04 08:17:28,817 - main - INFO - SL de la posición #88906281 movido +1 pips.
+2025-08-04 08:17:42,608 - main - INFO - SL de la posición #88906281 movido +1 pips.
+2025-08-04 08:17:42,874 - main - INFO - SL de la posición #88906281 movido +1 pips.
+2025-08-04 08:17:43,162 - main - INFO - SL de la posición #88906281 movido +1 pips.
+2025-08-04 08:17:50,355 - main - INFO - Posición #88906281 movida a BE +1 pips.
+2025-08-04 08:25:26,616 - main - INFO - INTENTANDO EJECUTAR ORDEN: SELL 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 08:25:26,932 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88906302
+2025-08-04 08:26:46,826 - main - INFO - SL de la posición #88906302 movido +1 pips.
+2025-08-04 08:26:47,092 - main - INFO - SL de la posición #88906302 movido +1 pips.
+2025-08-04 08:26:47,358 - main - INFO - SL de la posición #88906302 movido +1 pips.
+2025-08-04 08:26:47,626 - main - INFO - SL de la posición #88906302 movido +1 pips.
+2025-08-04 08:26:47,912 - main - INFO - SL de la posición #88906302 movido +1 pips.
+2025-08-04 08:26:50,446 - main - INFO - SL de la posición #88906302 movido +1 pips.
+2025-08-04 08:26:50,711 - main - INFO - SL de la posición #88906302 movido +1 pips.
+2025-08-04 08:26:50,981 - main - INFO - SL de la posición #88906302 movido +1 pips.
+2025-08-04 08:26:51,267 - main - INFO - SL de la posición #88906302 movido +1 pips.
+2025-08-04 08:27:06,527 - main - INFO - Posición #88906302 movida a BE +1 pips.
+2025-08-04 08:27:33,206 - main - INFO - SL de la posición #88906302 movido +1 pips.
+2025-08-04 08:27:45,399 - main - INFO - SL de la posición #88906302 movido +1 pips.
+2025-08-04 08:28:09,999 - main - INFO - Cerrando 1 posicion(es) para EURUSD...
+2025-08-04 08:28:10,333 - main - INFO - Todas las posiciones para EURUSD han sido cerradas.
+2025-08-04 08:28:16,502 - main - ERROR - Error en WebSocket: WebSocketDisconnect()
+2025-08-04 08:28:16,519 - main - INFO - Suscripciones canceladas.
+2025-08-04 08:52:30,579 - main - INFO - INTENTANDO EJECUTAR ORDEN: BUY 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 08:52:30,920 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88906352
+2025-08-04 08:53:00,854 - main - INFO - Cerrando 2 posicion(es) para EURUSD...
+2025-08-04 08:53:01,510 - main - INFO - Todas las posiciones para EURUSD han sido cerradas.
+2025-08-04 08:53:05,003 - main - INFO - INTENTANDO EJECUTAR ORDEN: SELL 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 08:53:05,325 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88906355
+2025-08-04 08:56:32,751 - main - INFO - SL de la posición #88906355 movido +1 pips.
+2025-08-04 08:56:33,128 - main - INFO - SL de la posición #88906355 movido +1 pips.
+2025-08-04 08:56:33,548 - main - INFO - SL de la posición #88906355 movido +1 pips.
+2025-08-04 08:56:33,942 - main - INFO - SL de la posición #88906355 movido +1 pips.
+2025-08-04 09:01:09,578 - main - INFO - Posición #88906355 movida a BE +1 pips.
+2025-08-04 09:01:12,193 - main - INFO - SL de la posición #88906355 movido +1 pips.
+2025-08-04 09:01:13,313 - main - INFO - SL de la posición #88906355 movido +1 pips.
+2025-08-04 09:01:14,346 - main - INFO - SL de la posición #88906355 movido +1 pips.
+2025-08-04 09:02:03,946 - main - ERROR - Error en WebSocket: WebSocketDisconnect()
+2025-08-04 09:02:03,955 - main - INFO - Suscripciones canceladas.
+2025-08-04 09:07:40,911 - main - INFO - INTENTANDO EJECUTAR ORDEN: BUY 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 09:07:41,238 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88906483
+2025-08-04 09:30:12,322 - main - INFO - Posición #88906483 movida a BE +1 pips.
+2025-08-04 09:30:14,985 - main - INFO - SL de la posición #88906483 movido +1 pips.
+2025-08-04 09:30:15,251 - main - INFO - SL de la posición #88906483 movido +1 pips.
+2025-08-04 09:30:15,517 - main - INFO - SL de la posición #88906483 movido +1 pips.
+2025-08-04 09:30:15,807 - main - INFO - SL de la posición #88906483 movido +1 pips.
+2025-08-04 09:30:16,075 - main - INFO - SL de la posición #88906483 movido +1 pips.
+2025-08-04 09:30:16,352 - main - INFO - SL de la posición #88906483 movido +1 pips.
+2025-08-04 09:30:16,616 - main - INFO - SL de la posición #88906483 movido +1 pips.
+2025-08-04 09:30:16,909 - main - INFO - SL de la posición #88906483 movido +1 pips.
+2025-08-04 09:30:17,175 - main - INFO - SL de la posición #88906483 movido +1 pips.
+2025-08-04 09:30:17,445 - main - INFO - SL de la posición #88906483 movido +1 pips.
+2025-08-04 09:30:17,714 - main - INFO - SL de la posición #88906483 movido +1 pips.
+2025-08-04 09:30:17,983 - main - INFO - SL de la posición #88906483 movido +1 pips.
+2025-08-04 09:30:18,249 - main - INFO - SL de la posición #88906483 movido +1 pips.
+2025-08-04 09:30:18,543 - main - INFO - SL de la posición #88906483 movido +1 pips.
+2025-08-04 09:30:18,812 - main - INFO - SL de la posición #88906483 movido +1 pips.
+2025-08-04 09:30:19,079 - main - INFO - SL de la posición #88906483 movido +1 pips.
+2025-08-04 09:30:19,351 - main - INFO - SL de la posición #88906483 movido +1 pips.
+2025-08-04 09:30:19,618 - main - INFO - SL de la posición #88906483 movido +1 pips.
+2025-08-04 09:30:19,886 - main - INFO - SL de la posición #88906483 movido +1 pips.
+2025-08-04 09:43:18,681 - main - INFO - INTENTANDO EJECUTAR ORDEN: BUY 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 09:43:19,016 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88906573
+2025-08-04 09:47:12,816 - main - INFO - Posición #88906573 movida a BE +1 pips.
+2025-08-04 09:47:35,394 - main - INFO - SL de la posición #88906573 movido +1 pips.
+2025-08-04 09:52:01,071 - main - INFO - INTENTANDO EJECUTAR ORDEN: BUY 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 09:52:01,397 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88906587
+2025-08-04 09:55:05,924 - main - ERROR - Error en WebSocket: WebSocketDisconnect()
+2025-08-04 09:55:05,940 - main - INFO - Suscripciones canceladas.
+2025-08-04 10:07:57,896 - main - ERROR - Error en WebSocket: WebSocketDisconnect()
+2025-08-04 10:07:57,906 - main - INFO - Suscripciones canceladas.
+2025-08-04 10:12:58,853 - main - ERROR - Error en WebSocket: WebSocketDisconnect()
+2025-08-04 10:12:58,863 - main - INFO - Suscripciones canceladas.
+2025-08-04 10:14:57,052 - main - INFO - Posición #88906587 movida a BE +1 pips.
+2025-08-04 10:14:58,638 - main - INFO - Cerrando 1 posicion(es) para EURUSD...
+2025-08-04 10:14:58,968 - main - INFO - Todas las posiciones para EURUSD han sido cerradas.
+2025-08-04 10:17:42,874 - main - INFO - INTENTANDO EJECUTAR ORDEN: BUY 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 10:17:43,218 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88906710
+2025-08-04 10:19:59,891 - main - INFO - Posición #88906710 movida a BE +1 pips.
+2025-08-04 10:20:00,604 - main - INFO - SL de la posición #88906710 movido +1 pips.
+2025-08-04 10:24:08,208 - main - INFO - INTENTANDO EJECUTAR ORDEN: BUY 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 10:24:08,563 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88906725
+2025-08-04 10:28:05,698 - main - INFO - Posición #88906725 movida a BE +1 pips.
+2025-08-04 10:30:53,815 - main - ERROR - Error en WebSocket: WebSocketDisconnect()
+2025-08-04 10:30:53,852 - main - INFO - Suscripciones canceladas.
+2025-08-04 10:33:33,169 - main - INFO - INTENTANDO EJECUTAR ORDEN: SELL 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 10:33:33,518 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88906913
+2025-08-04 10:41:18,339 - main - INFO - Posición #88906913 movida a BE +1 pips.
+2025-08-04 10:41:21,618 - main - INFO - SL de la posición #88906913 movido +1 pips.
+2025-08-04 10:41:35,304 - main - INFO - SL de la posición #88906913 movido +1 pips.
+2025-08-04 10:56:35,465 - main - INFO - INTENTANDO EJECUTAR ORDEN: BUY 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 10:56:35,798 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88907089
+2025-08-04 10:56:49,988 - main - INFO - Posición #88907089 movida a BE +1 pips.
+2025-08-04 10:59:06,752 - main - INFO - INTENTANDO EJECUTAR ORDEN: BUY 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 10:59:07,077 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88907107
+2025-08-04 11:06:47,144 - main - INFO - Posición #88907107 movida a BE +1 pips.
+2025-08-04 11:08:12,515 - main - INFO - INTENTANDO EJECUTAR ORDEN: BUY 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 11:08:12,840 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88907412
+2025-08-04 11:59:42,949 - main - INFO - INTENTANDO EJECUTAR ORDEN: BUY 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 11:59:43,321 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88910090
+2025-08-04 12:07:52,517 - main - INFO - Posición #88910090 movida a BE +1 pips.
+2025-08-04 13:14:27,418 - main - INFO - INTENTANDO EJECUTAR ORDEN: BUY 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 13:14:27,740 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88915588
+2025-08-04 13:14:42,766 - main - INFO - INTENTANDO EJECUTAR ORDEN: BUY 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 13:14:43,102 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88915622
+2025-08-04 13:25:06,120 - main - INFO - INTENTANDO EJECUTAR ORDEN: BUY 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 13:25:06,450 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88917122
+2025-08-04 13:25:23,888 - main - INFO - INTENTANDO EJECUTAR ORDEN: BUY 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 13:25:24,215 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88917126
+2025-08-04 13:25:51,331 - main - INFO - INTENTANDO EJECUTAR ORDEN: BUY 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 13:25:51,679 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88917163
+2025-08-04 13:44:42,052 - main - INFO - Posición #88915588 movida a BE +1 pips.
+2025-08-04 13:44:48,807 - main - INFO - Cerrando 5 posicion(es) para EURUSD...
+2025-08-04 13:44:49,066 - main - ERROR - Fallo al cerrar la posición #88915588: Position doesn't exist
+2025-08-04 13:44:53,212 - main - INFO - Cerrando 4 posicion(es) para EURUSD...
+2025-08-04 13:44:54,536 - main - INFO - Todas las posiciones para EURUSD han sido cerradas.
+2025-08-04 13:48:08,204 - main - INFO - INTENTANDO EJECUTAR ORDEN: BUY 0.01 lotes de EURUSD con SL=10, TP=30
+2025-08-04 13:48:08,546 - main - INFO - ¡ORDEN EJECUTADA CON ÉXITO! Ticket: 88919930
+2025-08-04 13:53:29,692 - main - ERROR - Error en WebSocket: WebSocketDisconnect()
+2025-08-04 13:53:29,704 - main - INFO - Suscripciones canceladas.
+2025-08-04 13:53:30,583 - main - ERROR - Error en WebSocket: WebSocketDisconnect()
+2025-08-04 13:53:30,593 - main - INFO - Suscripciones canceladas.
+2025-08-04 13:53:30,606 - main - INFO - Conexión con MetaTrader 5 cerrada.
+2025-08-04 14:05:08,229 - INFO - Configuración cargada: ['EURUSD']
+2025-08-04 14:05:08,278 - INFO - \u2705 Conexión con MetaTrader 5 establecida.
+2025-08-04 14:05:49,936 - INFO - CloseOperation: 1 posiciones para EURUSD
+2025-08-04 14:06:56,495 - INFO - \u2705 ORDEN EJECUTADA: BUY 0.01 EURUSD
+2025-08-04 14:07:02,968 - INFO - CloseOperation: 1 posiciones para EURUSD
+2025-08-04 14:45:18,960 - INFO - \u2705 ORDEN EJECUTADA: BUY 0.01 EURUSD
+2025-08-04 14:48:35,745 - INFO - \u2705 BE +1 aplicado a #88926543
+2025-08-04 14:48:39,999 - INFO - \u2705 Trailing Stop +1 aplicado a #88926543
+2025-08-04 14:51:01,818 - ERROR - Error en WebSocket: WebSocketDisconnect()
+2025-08-04 14:51:01,827 - INFO - Suscripciones canceladas.
+2025-08-04 14:51:01,845 - INFO - \U0001f50c Conexión con MetaTrader 5 cerrada.

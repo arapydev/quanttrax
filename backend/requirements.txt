@@ -1,0 +1,20 @@
+# =========================
+# Core del Sistema
+# =========================
+fastapi[all]             # FastAPI + Uvicorn + Pydantic + Starlette
+MetaTrader5              # Conexión con MT5
+numpy<2.0                # Para pandas y cálculos (compatibilidad)
+pandas                   # Manipulación de datos
+pandas-ta==0.3.14b0      # Indicadores técnicos
+
+# =========================
+# Comunicación (futuro OMS en Rust)
+# =========================
+grpcio                   # Cliente/Server gRPC (para conectar con Rust)
+grpcio-tools             # Para generar código gRPC (protoc)
+
+# =========================
+# Desarrollo y Análisis
+# =========================
+jupyterlab               # Para backtesting y análisis
+python-dotenv            # Opcional: para variables de entorno

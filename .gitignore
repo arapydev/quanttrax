@@ -1,0 +1,23 @@
+# Flutter
+app/build/
+app/.dart_tool/
+app/.packages
+app/.metadata
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
